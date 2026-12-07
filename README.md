@@ -27,4 +27,3 @@ I'm a Software Engineer passionate about building modern web applications and so
 - LinkedIn: 
 - Portfolio: 
 - Email: 
--->
