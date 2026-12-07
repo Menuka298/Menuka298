@@ -24,7 +24,7 @@ I'm a Software Engineer passionate about building modern web applications and so
 
 ### Connect With Me
 
-- LinkedIn: Add your LinkedIn URL
-- Portfolio: Add your Portfolio URL
-- Email: Add your Professional Email: ...
+- LinkedIn: 
+- Portfolio: 
+- Email: 
 -->
